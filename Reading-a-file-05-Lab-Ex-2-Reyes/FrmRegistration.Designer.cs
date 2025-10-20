@@ -48,7 +48,8 @@
             this.tbContactNo = new System.Windows.Forms.TextBox();
             this.label1 = new System.Windows.Forms.Label();
             this.tbMI = new System.Windows.Forms.TextBox();
-            this.button1 = new System.Windows.Forms.Button();
+            this.btnRegister3 = new System.Windows.Forms.Button();
+            this.btnRecords = new System.Windows.Forms.Button();
             this.SuspendLayout();
             // 
             // lblRegistration
@@ -121,7 +122,7 @@
             // 
             // tbAge
             // 
-            this.tbAge.Location = new System.Drawing.Point(139, 114);
+            this.tbAge.Location = new System.Drawing.Point(139, 111);
             this.tbAge.Multiline = true;
             this.tbAge.Name = "tbAge";
             this.tbAge.Size = new System.Drawing.Size(164, 20);
@@ -270,14 +271,27 @@
             this.tbMI.Size = new System.Drawing.Size(92, 20);
             this.tbMI.TabIndex = 19;
             // 
-            // button1
+            // btnRegister3
             // 
-            this.button1.Location = new System.Drawing.Point(178, 179);
-            this.button1.Name = "button1";
-            this.button1.Size = new System.Drawing.Size(125, 33);
-            this.button1.TabIndex = 20;
-            this.button1.Text = "button1";
-            this.button1.UseVisualStyleBackColor = true;
+            this.btnRegister3.BackColor = System.Drawing.Color.BurlyWood;
+            this.btnRegister3.Font = new System.Drawing.Font("Britannic Bold", 11.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnRegister3.Location = new System.Drawing.Point(178, 179);
+            this.btnRegister3.Name = "btnRegister3";
+            this.btnRegister3.Size = new System.Drawing.Size(125, 33);
+            this.btnRegister3.TabIndex = 20;
+            this.btnRegister3.Text = "Register";
+            this.btnRegister3.UseVisualStyleBackColor = false;
+            // 
+            // btnRecords
+            // 
+            this.btnRecords.BackColor = System.Drawing.Color.BurlyWood;
+            this.btnRecords.Font = new System.Drawing.Font("Britannic Bold", 11.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnRecords.Location = new System.Drawing.Point(452, 179);
+            this.btnRecords.Name = "btnRecords";
+            this.btnRecords.Size = new System.Drawing.Size(125, 33);
+            this.btnRecords.TabIndex = 21;
+            this.btnRecords.Text = "Records";
+            this.btnRecords.UseVisualStyleBackColor = false;
             // 
             // FrmRegistration
             // 
@@ -286,7 +300,8 @@
             this.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("$this.BackgroundImage")));
             this.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch;
             this.ClientSize = new System.Drawing.Size(800, 237);
-            this.Controls.Add(this.button1);
+            this.Controls.Add(this.btnRecords);
+            this.Controls.Add(this.btnRegister3);
             this.Controls.Add(this.tbMI);
             this.Controls.Add(this.label1);
             this.Controls.Add(this.tbContactNo);
@@ -334,6 +349,7 @@
         private System.Windows.Forms.TextBox tbContactNo;
         private System.Windows.Forms.Label label1;
         private System.Windows.Forms.TextBox tbMI;
-        private System.Windows.Forms.Button button1;
+        private System.Windows.Forms.Button btnRegister3;
+        private System.Windows.Forms.Button btnRecords;
     }
 }
