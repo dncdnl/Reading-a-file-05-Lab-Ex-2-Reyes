@@ -39,5 +39,13 @@ namespace Reading_a_file_05_Lab_Ex_2_Reyes
             // Call DisplayToList Method
             DisplayToList();   
         }
+
+        // Event Handler for view Student Record Button
+        private void btnRegister1_Click(object sender, EventArgs e)
+        {
+            this.Hide();
+            FrmStudentRecord studentRecord = new FrmStudentRecord();
+            studentRecord.Show();
+        }
     }
 }

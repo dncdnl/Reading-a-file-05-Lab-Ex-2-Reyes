@@ -67,6 +67,7 @@
             this.btnRegister1.TabIndex = 2;
             this.btnRegister1.Text = "View Records";
             this.btnRegister1.UseVisualStyleBackColor = false;
+            this.btnRegister1.Click += new System.EventHandler(this.btnRegister1_Click);
             // 
             // openFileDialog1
             // 
