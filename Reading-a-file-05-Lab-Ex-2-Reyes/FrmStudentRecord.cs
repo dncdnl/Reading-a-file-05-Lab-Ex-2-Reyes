@@ -30,5 +30,12 @@ namespace Reading_a_file_05_Lab_Ex_2_Reyes
             FrmRegistration registration = new FrmRegistration();
             registration.Show();
         }
+        // Event Handler for Find Button
+        private void btnFind_Click(object sender, EventArgs e)
+        {
+            //making a relative search of items in the listview
+            String relativepath = @"../../Reyes_Danica_ReadingFiles";
+            String fullpath = System.IO.Path.GetFullPath(relativepath);
+        }
     }
 }
