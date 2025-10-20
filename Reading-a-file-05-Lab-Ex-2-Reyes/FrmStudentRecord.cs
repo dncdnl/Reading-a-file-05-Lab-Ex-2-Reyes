@@ -16,7 +16,22 @@ namespace Reading_a_file_05_Lab_Ex_2_Reyes
         {
             InitializeComponent();
         }
-
+        public void DisplayRecords()
+        {
+            //code to read and display records from a file
+            string relativepath = @"../../Reyes_Danica_ReadingFiles";
+            string filename = "Reyes_Danica_ReadingFiles.txt";
+            String fullpath = System.IO.Path.Combine(relativepath, filename);
+            using (System.IO.StreamReader sr = new System.IO.StreamReader(fullpath))
+            {
+                string _getRecord = "";
+                while ((_getRecord = sr.ReadLine()) != null)
+                {
+                    Console.WriteLine(_getRecord);
+                    lvRecord.Items.Add(_getRecord);
+                }
+            }
+        }
         // Event Handler for Upload Button
         private void btnUpload_Click(object sender, EventArgs e)
         {
@@ -34,8 +49,7 @@ namespace Reading_a_file_05_Lab_Ex_2_Reyes
         private void btnFind_Click(object sender, EventArgs e)
         {
             //making a relative search of items in the listview
-            String relativepath = @"../../Reyes_Danica_ReadingFiles";
-            String fullpath = System.IO.Path.GetFullPath(relativepath);
+            DisplayRecords();
         }
     }
 }
