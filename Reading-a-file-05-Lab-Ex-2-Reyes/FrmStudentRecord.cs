@@ -3,6 +3,7 @@ using System.Collections.Generic;
 using System.ComponentModel;
 using System.Data;
 using System.Drawing;
+using System.IO;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
@@ -22,7 +23,7 @@ namespace Reading_a_file_05_Lab_Ex_2_Reyes
             string relativepath = @"../../Reyes_Danica_ReadingFiles";
             string filename = "Reyes_Danica_ReadingFiles.txt";
             String fullpath = System.IO.Path.Combine(relativepath, filename);
-            using (System.IO.StreamReader sr = new System.IO.StreamReader(fullpath))
+            using (System.IO.StreamReader sr = File.OpenText(fullpath))
             {
                 string _getRecord = "";
                 while ((_getRecord = sr.ReadLine()) != null)
@@ -48,7 +49,7 @@ namespace Reading_a_file_05_Lab_Ex_2_Reyes
         // Event Handler for Find Button
         private void btnFind_Click(object sender, EventArgs e)
         {
-            //making a relative search of items in the listview
+            //display student records
             DisplayRecords();
         }
     }

@@ -281,6 +281,7 @@
             this.btnRegister3.TabIndex = 20;
             this.btnRegister3.Text = "Register";
             this.btnRegister3.UseVisualStyleBackColor = false;
+            this.btnRegister3.Click += new System.EventHandler(this.btnRegister3_Click);
             // 
             // btnRecords
             // 
