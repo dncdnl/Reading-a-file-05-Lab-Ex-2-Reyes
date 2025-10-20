@@ -23,5 +23,12 @@ namespace Reading_a_file_05_Lab_Ex_2_Reyes
             lvRecord.Items.Clear();
             MessageBox.Show("Successfully Uploaded!");
         }
+        // Event Handler for Register Student Button
+        private void btnRegister2_Click(object sender, EventArgs e)
+        {
+            this.Hide();
+            FrmRegistration registration = new FrmRegistration();
+            registration.Show();
+        }
     }
 }

@@ -68,6 +68,7 @@
             this.btnRegister2.TabIndex = 2;
             this.btnRegister2.Text = "Register";
             this.btnRegister2.UseVisualStyleBackColor = false;
+            this.btnRegister2.Click += new System.EventHandler(this.btnRegister2_Click);
             // 
             // btnFind
             // 
