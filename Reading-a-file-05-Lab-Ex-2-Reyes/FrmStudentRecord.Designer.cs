@@ -29,24 +29,24 @@
         private void InitializeComponent()
         {
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(FrmStudentRecord));
-            this.label1 = new System.Windows.Forms.Label();
+            this.lblViewRecords = new System.Windows.Forms.Label();
             this.lvRecord = new System.Windows.Forms.ListView();
             this.btnRegister2 = new System.Windows.Forms.Button();
             this.btnFind = new System.Windows.Forms.Button();
             this.btnUpload = new System.Windows.Forms.Button();
             this.SuspendLayout();
             // 
-            // label1
+            // lblViewRecords
             // 
-            this.label1.AutoSize = true;
-            this.label1.BackColor = System.Drawing.Color.Transparent;
-            this.label1.Font = new System.Drawing.Font("Harlow Solid Italic", 20.25F, System.Drawing.FontStyle.Italic, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label1.ForeColor = System.Drawing.Color.PeachPuff;
-            this.label1.Location = new System.Drawing.Point(13, 13);
-            this.label1.Name = "label1";
-            this.label1.Size = new System.Drawing.Size(168, 34);
-            this.label1.TabIndex = 0;
-            this.label1.Text = "View Records";
+            this.lblViewRecords.AutoSize = true;
+            this.lblViewRecords.BackColor = System.Drawing.Color.Transparent;
+            this.lblViewRecords.Font = new System.Drawing.Font("Harlow Solid Italic", 20.25F, System.Drawing.FontStyle.Italic, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblViewRecords.ForeColor = System.Drawing.Color.PeachPuff;
+            this.lblViewRecords.Location = new System.Drawing.Point(13, 13);
+            this.lblViewRecords.Name = "lblViewRecords";
+            this.lblViewRecords.Size = new System.Drawing.Size(168, 34);
+            this.lblViewRecords.TabIndex = 0;
+            this.lblViewRecords.Text = "View Records";
             // 
             // lvRecord
             // 
@@ -102,7 +102,7 @@
             this.Controls.Add(this.btnFind);
             this.Controls.Add(this.btnRegister2);
             this.Controls.Add(this.lvRecord);
-            this.Controls.Add(this.label1);
+            this.Controls.Add(this.lblViewRecords);
             this.Name = "FrmStudentRecord";
             this.Text = "FrmStudentRecord";
             this.ResumeLayout(false);
@@ -112,7 +112,7 @@
 
         #endregion
 
-        private System.Windows.Forms.Label label1;
+        private System.Windows.Forms.Label lblViewRecords;
         private System.Windows.Forms.ListView lvRecord;
         private System.Windows.Forms.Button btnRegister2;
         private System.Windows.Forms.Button btnFind;

@@ -65,7 +65,7 @@
             this.btnRegister1.Name = "btnRegister1";
             this.btnRegister1.Size = new System.Drawing.Size(259, 40);
             this.btnRegister1.TabIndex = 2;
-            this.btnRegister1.Text = "Register";
+            this.btnRegister1.Text = "View Records";
             this.btnRegister1.UseVisualStyleBackColor = false;
             // 
             // openFileDialog1
