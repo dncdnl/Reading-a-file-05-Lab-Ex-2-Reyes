@@ -32,6 +32,7 @@
             this.lvShowText = new System.Windows.Forms.ListView();
             this.btnOpen = new System.Windows.Forms.Button();
             this.btnRegister1 = new System.Windows.Forms.Button();
+            this.openFileDialog1 = new System.Windows.Forms.OpenFileDialog();
             this.SuspendLayout();
             // 
             // lvShowText
@@ -42,6 +43,7 @@
             this.lvShowText.Size = new System.Drawing.Size(427, 178);
             this.lvShowText.TabIndex = 0;
             this.lvShowText.UseCompatibleStateImageBehavior = false;
+            this.lvShowText.View = System.Windows.Forms.View.List;
             // 
             // btnOpen
             // 
@@ -65,6 +67,10 @@
             this.btnRegister1.Text = "Register";
             this.btnRegister1.UseVisualStyleBackColor = false;
             // 
+            // openFileDialog1
+            // 
+            this.openFileDialog1.FileName = "openFileDialog1";
+            // 
             // FrmOpenTextFile
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
@@ -86,6 +92,7 @@
         private System.Windows.Forms.ListView lvShowText;
         private System.Windows.Forms.Button btnOpen;
         private System.Windows.Forms.Button btnRegister1;
+        private System.Windows.Forms.OpenFileDialog openFileDialog1;
     }
 }
 
