@@ -19,17 +19,15 @@ namespace Reading_a_file_05_Lab_Ex_2_Reyes
         }
         public void DisplayRecords()
         {
-            //code to read and display records from a file
-            string relativepath = @"../../Reyes_Danica_ReadingFiles";
-            string filename = "Reyes_Danica_ReadingFiles.txt";
-            String fullpath = System.IO.Path.Combine(relativepath, filename);
-            using (System.IO.StreamReader sr = File.OpenText(fullpath))
+            openFileDialog1.InitialDirectory = @"C:\"; openFileDialog1.Title = "Browse Text Files"; openFileDialog1.DefaultExt = "txt";
+            openFileDialog1.Filter = "txt files (*.txt)|*.txt|All files (*.*)|*.*"; openFileDialog1.ShowDialog();
+            String path = openFileDialog1.FileName;
+            using (StreamReader streamReader = File.OpenText(path))
             {
-                string _getRecord = "";
-                while ((_getRecord = sr.ReadLine()) != null)
+                string _getText = "";
+                while ((_getText = streamReader.ReadLine()) != null)
                 {
-                    Console.WriteLine(_getRecord);
-                    lvRecord.Items.Add(_getRecord);
+                    Console.WriteLine(_getText); lvRecord.Items.Add(_getText);
                 }
             }
         }
