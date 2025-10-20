@@ -20,6 +20,7 @@ namespace Reading_a_file_05_Lab_Ex_2_Reyes
 
         public void DisplayToList()
         {
+            // Open File Dialog
             openFileDialog1.InitialDirectory = @"C:\"; openFileDialog1.Title = "Browse Text Files"; openFileDialog1.DefaultExt = "txt";
             openFileDialog1.Filter = "txt files (*.txt)|*.txt|All files (*.*)|*.*"; openFileDialog1.ShowDialog();
             String path = openFileDialog1.FileName;
@@ -35,6 +36,7 @@ namespace Reading_a_file_05_Lab_Ex_2_Reyes
         }
         private void btnOpen_Click(object sender, EventArgs e)
         {
+            // Call DisplayToList Method
             DisplayToList();   
         }
     }
