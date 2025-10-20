@@ -293,6 +293,7 @@
             this.btnRecords.TabIndex = 21;
             this.btnRecords.Text = "Records";
             this.btnRecords.UseVisualStyleBackColor = false;
+            this.btnRecords.Click += new System.EventHandler(this.btnRecords_Click);
             // 
             // FrmRegistration
             // 

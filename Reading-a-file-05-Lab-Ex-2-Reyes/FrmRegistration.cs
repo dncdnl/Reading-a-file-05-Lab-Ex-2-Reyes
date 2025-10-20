@@ -39,5 +39,12 @@ namespace Reading_a_file_05_Lab_Ex_2_Reyes
                 }
             }
         }
+        // Event Handler for Records Button
+        private void btnRecords_Click(object sender, EventArgs e)
+        {
+            this.Hide();
+            FrmStudentRecord studentRecord = new FrmStudentRecord();
+            studentRecord.Show();
+        }
     }
 }
