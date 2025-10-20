@@ -16,5 +16,12 @@ namespace Reading_a_file_05_Lab_Ex_2_Reyes
         {
             InitializeComponent();
         }
+
+        // Event Handler for Upload Button
+        private void btnUpload_Click(object sender, EventArgs e)
+        {
+            lvRecord.Items.Clear();
+            MessageBox.Show("Successfully Uploaded!");
+        }
     }
 }
