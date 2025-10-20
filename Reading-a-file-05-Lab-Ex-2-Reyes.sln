@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.10.35027.167
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Reading-a-file-05-Lab-Ex-2-Reyes", "Reading-a-file-05-Lab-Ex-2-Reyes\Reading-a-file-05-Lab-Ex-2-Reyes.csproj", "{EFC27BF2-0B65-4D48-8141-984A11D8E385}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{EFC27BF2-0B65-4D48-8141-984A11D8E385}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EFC27BF2-0B65-4D48-8141-984A11D8E385}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EFC27BF2-0B65-4D48-8141-984A11D8E385}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EFC27BF2-0B65-4D48-8141-984A11D8E385}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {83C88F23-D58D-4F97-BA85-F65071123ACA}
+	EndGlobalSection
+EndGlobal
